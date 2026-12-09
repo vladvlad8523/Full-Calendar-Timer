@@ -32,6 +32,6 @@ Stay organized. Track your time. Stay focused.
 ## Screenshots
 
 <p align="center">
-  <img src="images/settings.png" width="49%" />
-  <img src="images/timer.png" width="49%" />
+  <img src="[images/settings.png"](https://github.com/vladvlad8523/Full-Calendar-Timer/blob/main/2026-12-09_05-50.png) width="49%" />
+  <img src="[images/timer.png](https://github.com/vladvlad8523/Full-Calendar-Timer/blob/main/2026-12-09_05-51.png)" width="49%" />
 </p>
