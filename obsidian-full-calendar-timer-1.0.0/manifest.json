@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-full-calendar-timer",
+  "name": "Full Calendar Timer",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Companion plugin for Obsidian Full Calendar - adds a persistent countdown timer panel for calendar events",
+  "author": "pikaos",
+  "isDesktopOnly": false
+}
