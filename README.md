@@ -27,3 +27,11 @@ Purpose
 The goal of Full Calendar Timer is to make time management easier by combining calendar scheduling and time tracking in one place, without leaving Obsidian.
 
 Stay organized. Track your time. Stay focused.
+
+
+## Screenshots
+
+<p align="center">
+  <img src="images/settings.png" width="49%" />
+  <img src="images/timer.png" width="49%" />
+</p>
